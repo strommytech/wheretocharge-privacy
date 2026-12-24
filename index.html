@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WhereToCharge – Datenschutzerklärung</title>
+<style>
+  /* No web fonts: the page loads nothing from other servers (a font from Google Fonts would send
+     every visitor's IP address to Google). */
+  :root {
+    --bg: #ffffff;
+    --bg-tint: #f0f6ff;
+    --text: #111827;
+    --text-sec: #4b5563;
+    --text-muted: #6b7280;
+    --accent: #1565C0;
+    --accent-light: #dbeafe;
+    --border: #e5e7eb;
+    --radius: 8px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0f172a;
+      --bg-tint: #1e2d45;
+      --text: #f1f5f9;
+      --text-sec: #94a3b8;
+      --text-muted: #8391a7;
+      --accent: #60a5fa;
+      --accent-light: #1e3a5f;
+      --border: #1e293b;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0f172a;
+    --bg-tint: #1e2d45;
+    --text: #f1f5f9;
+    --text-sec: #94a3b8;
+    --text-muted: #8391a7;
+    --accent: #60a5fa;
+    --accent-light: #1e3a5f;
+    --border: #1e293b;
+  }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    font-size: 16px;
+    line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+  }
+  .header {
+    background: #1565C0;
+    padding: 48px 24px 40px;
+    text-align: center;
+  }
+  .header-label {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.7);
+    margin-bottom: 10px;
+  }
+  .header h1 {
+    font-size: clamp(22px, 5vw, 32px);
+    font-weight: 600;
+    color: #fff;
+    text-wrap: balance;
+    line-height: 1.25;
+  }
+  .header-date {
+    margin-top: 10px;
+    font-size: 13px;
+    color: rgba(255,255,255,0.7);
+  }
+  .container {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 0 20px 80px;
+  }
+  .intro {
+    background: var(--bg-tint);
+    border-left: 3px solid var(--accent);
+    border-radius: 0 var(--radius) var(--radius) 0;
+    padding: 20px 24px;
+    margin: 40px 0 48px;
+    font-size: 15px;
+    color: var(--text-sec);
+    line-height: 1.7;
+  }
+  .section { margin: 48px 0; }
+  .section-label {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 10px;
+  }
+  h2 {
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--text);
+    margin-bottom: 16px;
+    text-wrap: balance;
+    line-height: 1.35;
+  }
+  h3 {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--text);
+    margin: 24px 0 8px;
+  }
+  p { color: var(--text-sec); margin-bottom: 14px; }
+  p:last-child { margin-bottom: 0; }
+  ul {
+    color: var(--text-sec);
+    padding-left: 20px;
+    margin-bottom: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .service-list {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 14px;
+  }
+  .service-item {
+    background: var(--bg-tint);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 14px 16px;
+  }
+  .service-name { font-weight: 600; color: var(--text); font-size: 15px; }
+  .service-desc { font-size: 14px; color: var(--text-sec); margin-top: 4px; line-height: 1.6; }
+  .service-desc b { font-weight: 600; color: var(--text); }
+  .divider { border: none; border-top: 1px solid var(--border); margin: 0; }
+  a { color: var(--accent); text-decoration: none; overflow-wrap: anywhere; }
+  a:hover, a:focus-visible { text-decoration: underline; }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 2px; }
+  .contact-box {
+    background: var(--bg-tint);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 20px 24px;
+  }
+  .contact-box strong { color: var(--text); }
+  .footer {
+    text-align: center;
+    padding: 32px 24px;
+    font-size: 13px;
+    color: var(--text-muted);
+    border-top: 1px solid var(--border);
+  }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-label">WhereToCharge</div>
+  <h1>Datenschutzerklärung<br>Privacy Policy</h1>
+  <div class="header-date">Zuletzt aktualisiert · Last updated: 24. Dezember 2026</div>
+</div>
+
+<div class="container">
+
+  <div class="intro">
+    <p>WhereToCharge zeigt dir, ob sich der Umweg zu einer Ladestation lohnt. Die App hat keine Nutzerkonten, keine Werbung, kein Tracking und keine Analyse-Werkzeuge. Ladestationen, Routen und die Ortssuche in Deutschland liefert ein eigener Server des Entwicklers in Deutschland. Er verarbeitet deine Anfragen nur, um sie zu beantworten. Gezählt wird nur, wie viele Anfragen er bekommt, ohne IP-Adresse, Route oder Suchtext. Weitere Daten gehen nur an die unten genannten Dienste, und nur, wenn eine Funktion sie braucht.</p>
+    <p>WhereToCharge shows you whether the detour to a charging station pays off. The app has no user accounts, no ads, no tracking and no analytics. Charging stations, routes and the place search in Germany come from the developer's own server in Germany. It processes your requests only to answer them. It only counts how many requests it receives, without IP address, route or search text. Other data is sent only to the services listed below, and only when a feature needs it.</p>
+  </div>
+
+  <hr class="divider">
+  <div class="section">
+    <div class="section-label">1 · Verantwortlicher / Controller</div>
+    <h2>Wer ist verantwortlich?</h2>
+    <p>Verantwortlich im Sinne der Datenschutz-Grundverordnung (DSGVO) ist:</p>
+    <div class="contact-box">
+      <strong>Strommy-Tech</strong><br>
+      <span style="font-size:13px;color:var(--text-muted)">Inhaber: Simon Stromberg</span><br>
+      Rosenweg 9<br>
+      77963 Schwanau<br>
+      Deutschland<br>
+      <a href="mailto:strommytech@gmail.com">strommytech@gmail.com</a>
+    </div>
+  </div>
+
+
+  <hr class="divider">
+  <div class="section">
+    <div class="section-label">2 · Standort / Location</div>
+    <h2>Wofür die App deinen Standort nutzt</h2>
+    <p>Mit deiner Erlaubnis (Android-Berechtigung „Standort“, genau oder ungefähr) nutzt die App deinen Standort, solange du sie verwendest – auf dem Handy oder in Android Auto. Einen Zugriff im Hintergrund fordert sie nicht an. Der Standort dient dazu,</p>
+    <ul>
+      <li>Ladestationen in deiner Nähe zu finden,</li>
+      <li>deine Position als Startpunkt einer Route zu verwenden,</li>
+      <li>dich auf der Karte anzuzeigen, auch auf der Karte in Android Auto, und</li>
+      <li>das Land deines Standorts zu erkennen, damit Orte in anderen Ländern mit ihrem Land angezeigt werden.</li>
+    </ul>
+    <p>Dafür sendet die App Koordinaten an den Server des Entwicklers und, je nach Fahrt, an die öffentlichen Dienste für Routen und Ortssuche (siehe Abschnitt 4). Solange kein Ziel gewählt ist, sucht die App schon beim Öffnen Ladestationen rund um dich und sendet dafür deine Position so genau, wie Android sie liefert; mit Ziel sendet sie die Route ab deinem Start. Für das Land genügt deine auf etwa 1 km gerundete Position. Die zuletzt bekannte Position speichert die App auf deinem Gerät (siehe Abschnitt 3). Du kannst die Berechtigung jederzeit in den Android-Einstellungen entziehen. Ohne sie kannst du Start und Ziel weiterhin selbst eingeben.</p>
+  </div>
+
+  <hr class="divider">
+  <div class="section">
+    <div class="section-label">3 · Auf deinem Gerät / On your device</div>
+    <h2>Was auf deinem Gerät gespeichert wird</h2>
+    <p>Folgende Daten speichert die App lokal auf deinem Gerät. Was davon für eine Suche an einen Dienst geht, steht in Abschnitt 4.</p>
+    <ul>
+      <li><b>Einstellungen:</b> Akkugröße, Verbrauch, maximale Ladeleistung, Akkustand oder Reichweite beim Start, Reserve, Ladeziel, Mindestleistung der Ladestationen, maximaler Abstand zur Route, Einheiten, Sprache, Heimatland, Hell/Dunkel, Preisanzeige und der Schalter „Debug-Werkzeuge“</li>
+      <li><b>Deine Ladekarten:</b> welche Karten du ausgewählt hast, und bei selbst angelegten Karten Name, Preis pro kWh, Grundgebühr und Betreiber</li>
+      <li><b>Fahrzeuge</b> (wenn du mehrere anlegst): Name, Akkugröße, Verbrauch, maximale Ladeleistung und – nur, wenn du es zuordnest – der Name eines Bluetooth-Geräts. Dafür fragt die App nach der Berechtigung „Geräte in der Nähe“. Sie liest damit nur die Namen gekoppelter und verbundener Bluetooth-Geräte, um das passende Fahrzeug zu wählen. Diese Namen werden nicht übertragen. Die Berechtigung kannst du jederzeit in den Android-Einstellungen entziehen.</li>
+      <li><b>Zuletzt bekannte Position</b> (Breiten- und Längengrad mit Zeitpunkt) und das Land deines Starts: Damit öffnet die Karte dort, wo du zuletzt warst, und Android Auto kann eine höchstens 15 Minuten alte Position verwenden. Sie wird bei jeder neuen Position überschrieben.</li>
+      <li><b>Fahrtdaten für Android Auto:</b> die letzte Route, die Ladevorschläge sowie Name und Koordinaten von Start und Ziel, damit das Auto sie anzeigen und neu berechnen kann</li>
+      <li><b>Protokolle von Android Auto:</b> ein Absturzprotokoll und ein Ablaufprotokoll der letzten 120 Ereignisse. Sie können eingegebene oder gesprochene Suchbegriffe und die Koordinaten gewählter Ziele enthalten. Sie dienen der Fehlersuche, sind nur bei eingeschalteten Debug-Werkzeugen sichtbar und verlassen das Gerät nur, wenn du sie selbst weitergibst, etwa per E-Mail (siehe Abschnitt 5).</li>
+      <li><b>Zähler:</b> wie viele Abfragen die App am Tag gestellt hat und wie oft sie in den letzten 30 Tagen auf einen ausgelasteten Dienst warten musste. Keine Orte, Ziele oder Suchbegriffe.</li>
+      <li><b>Unterstützung:</b> ob du die App über einen freiwilligen Kauf unterstützt hast. Die Käufe wickelt Google Play ab (siehe Abschnitt 4).</li>
+      <li><b>Zwischenspeicher der Kartenkacheln</b>, damit die Karte schneller lädt</li>
+    </ul>
+    <p>Du löschst all das über Android-Einstellungen → Apps → WhereToCharge → Speicher → „Daten löschen“ oder indem du die App deinstallierst. In die Google-Sicherung deines Geräts werden die Daten nicht aufgenommen.</p>
+  </div>
+
+  <hr class="divider">
+  <div class="section">
+    <div class="section-label">4 · Server und Dienste / Server and Services</div>
+    <h2>Wohin die App Daten sendet</h2>
+    <p>Bei jedem Abruf erhält der Empfänger technisch bedingt deine IP-Adresse und eine Kennung der App (nicht deines Geräts). Deinen Namen, deine E-Mail-Adresse oder Gerätekennungen sendet die App nicht.</p>
+    <h3>Server des Entwicklers</h3>
+    <p>Der Server api.strommy-tech.de steht in Deutschland und wird vom Entwickler selbst betrieben.</p>
+    <ul class="service-list">
+      <li class="service-item">
+        <div class="service-name">Ladestationen und Kartenpreise</div>
+        <div class="service-desc"><b>Übermittelt:</b> der Verlauf deiner Route (bis zu 1000 Punkte) bzw. ohne Ziel deine Position oder dein gewählter Startpunkt; die Mitte des Kartenausschnitts, wenn du die Karte weiter verschiebst (ab etwa 10 km; die App sucht dann dort von selbst); der Suchbereich, der sich auch aus deinem Akkustand ergibt; die Mindestleistung; die Kennungen deiner ausgewählten Ladekarten. Von selbst angelegten Karten wird nur eine laufende Nummer gesendet, nicht Name oder Preis. · <b>Zweck:</b> Ladestationen mit Preis, Leistung und Belegung finden. Das gilt auch für Fahrten ins Ausland. Die Stationsdaten holt sich der Server vorab aus offenen Datenquellen; deine Anfrage gibt er nicht an sie weiter.</div>
+      </li>
+      <li class="service-item">
+        <div class="service-name">Routen und Ortssuche in Deutschland</div>
+        <div class="service-desc"><b>Übermittelt:</b> Koordinaten von Start, Ziel und Ladestationen; der Text, den du in der Ortssuche tippst oder in Android Auto eingibst bzw. sprichst; die Koordinaten eines Punkts, den du auf der Karte lange drückst; deine auf etwa 1 km gerundete Position, um das Land zu bestimmen (erneut nach einem Neustart der App oder wenn du dich über 50 km entfernt hast) · <b>Zweck:</b> Route, Umweg zu jeder Ladestation, Orte und Adressen finden. Der Server nutzt dafür die freie Software OSRM und Photon mit Kartendaten von OpenStreetMap.</div>
+      </li>
+    </ul>
+    <p><b>Was der Server speichert:</b> Deine IP-Adresse, Positionen, Routen und Suchtexte verarbeitet er nur, um die Anfrage zu beantworten; er schreibt sie in kein Protokoll. Um die Auslastung einzuschätzen, zählt er die Anfragen. Dazu hält er je Anfrage nur fest: Zeitpunkt, Name der App, Art der Anfrage (zum Beispiel „Route“ oder „Ortssuche“), Dauer, Datenmenge und ob sie geklappt hat. Bei einer Störung kommt eine technische Fehlermeldung ohne diese persönlichen Angaben dazu. Rückschlüsse auf dich oder dein Gerät sind damit nicht vorgesehen und für den Entwickler nicht möglich. Zählung und Fehlermeldungen werden nach etwa 14 Tagen gelöscht.</p>
+    <h3>Dienste anderer Anbieter</h3>
+    <p>Diese Anbieter verarbeiten die Daten in eigener Verantwortung nach ihren Datenschutzbestimmungen.</p>
+    <ul class="service-list">
+      <li class="service-item">
+        <div class="service-name">OSRM-Routenserver (FOSSGIS e.V.) – Routen außerhalb Deutschlands</div>
+        <div class="service-desc">Nur wenn Start oder Ziel im Ausland oder nahe der Grenze liegt oder der Server des Entwicklers nicht erreichbar ist. <b>Übermittelt:</b> Koordinaten von Start, Ziel und Ladestationen · <b>Zweck:</b> Route sowie Umweg zu jeder Ladestation. Die Anfragen werden dort in einem Server-Protokoll gespeichert. · <a href="https://www.fossgis.de/">fossgis.de</a></div>
+      </li>
+      <li class="service-item">
+        <div class="service-name">Photon (komoot) – Ersatz für die Ortssuche und Adressen im Ausland</div>
+        <div class="service-desc"><b>Übermittelt:</b> wenn der Server des Entwicklers nicht erreichbar ist, der eingegebene oder gesprochene Suchtext – ohne deinen Standort; wenn er nicht erreichbar ist, zu einem Punkt nichts findet oder der Punkt im Ausland oder nahe der Grenze liegt, die Koordinaten eines lange gedrückten Punkts sowie deine auf etwa 1 km gerundete Position, um das Land zu bestimmen · <b>Zweck:</b> Orte und Adressen finden · Anbieter: komoot GmbH · <a href="https://www.komoot.com/privacy">komoot.com/privacy</a></div>
+      </li>
+      <li class="service-item">
+        <div class="service-name">OpenFreeMap – Karte auf dem Handy</div>
+        <div class="service-desc"><b>Übermittelt:</b> welche Kartenkacheln geladen werden, also der angezeigte Kartenausschnitt · <b>Zweck:</b> Kartendarstellung · <a href="https://openfreemap.org/privacy/">openfreemap.org</a></div>
+      </li>
+      <li class="service-item">
+        <div class="service-name">OpenStreetMap-Kartenkacheln (OpenStreetMap Foundation) – Karte in Android Auto</div>
+        <div class="service-desc"><b>Übermittelt:</b> welche Kartenkacheln geladen werden, also der angezeigte Kartenausschnitt · <b>Zweck:</b> Karte in Android Auto und Ersatzkarte auf dem Handy, falls OpenFreeMap nicht erreichbar ist · Anbieter im Vereinigten Königreich, für das ein Angemessenheitsbeschluss der EU-Kommission besteht · <a href="https://osmfoundation.org/wiki/Privacy_Policy">osmfoundation.org</a></div>
+      </li>
+      <li class="service-item">
+        <div class="service-name">Navigation, zum Beispiel Google Maps – nur wenn du sie öffnest</div>
+        <div class="service-desc"><b>Übermittelt:</b> Koordinaten der Ladestation und, beim Hinzufügen zur Route, von Start und Ziel – erst wenn du auf dem Handy oder in Android Auto die Navigation startest oder das Kartensymbol antippst. In Android Auto öffnet sich die Navigations-App, die du dort nutzt. · Anbieter von Google Maps: Google · <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></div>
+      </li>
+      <li class="service-item">
+        <div class="service-name">Android Auto (Google)</div>
+        <div class="service-desc"><b>Übermittelt:</b> die Inhalte der Auto-Bildschirme (Karte, Ladestationen, Preise) an die Android-Auto-App, die sie im Auto anzeigt · <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></div>
+      </li>
+      <li class="service-item">
+        <div class="service-name">Google Play – Installation und In-App-Käufe</div>
+        <div class="service-desc"><b>Zweck:</b> Installation, Updates und die Abwicklung freiwilliger Käufe über Google Play. Der Entwickler erhält keine Zahlungsdaten. Je nach deinen Android-Einstellungen stellt Google dem Entwickler Absturzberichte ohne deinen Namen bereit. · <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></div>
+      </li>
+    </ul>
+  </div>
+
+  <hr class="divider">
+  <div class="section">
+    <div class="section-label">5 · Feedback / Feedback &amp; Error Reports</div>
+    <h2>Feedback und Fehlerberichte</h2>
+    <p>Feedback, Fehlerberichte und die Protokolle von Android Auto sendest du per E-Mail. Die App öffnet dafür nur dein E-Mail-Programm mit einem vorausgefüllten Text. Ob und was du sendest, entscheidest du selbst. Je nach Bericht und deiner Wahl kann der Text enthalten:</p>
+    <ul>
+      <li>App-Version, Gerätemodell und Android-Version</li>
+      <li>deine Einstellungen (Akkugröße, Verbrauch, maximale Ladeleistung, Akkustand oder Reichweite, maximaler Abstand zur Route) und die Zahl der Abfragen des Tages</li>
+      <li>wie oft die App in den letzten 30 Tagen auf einen Dienst warten musste</li>
+      <li>bei einem Absturz: Zeitpunkt, Fehlermeldung, technischen Ablauf, den letzten Schritt und den Namen des Ziels</li>
+      <li>bei den Protokollen von Android Auto: deren Inhalt (siehe Abschnitt 3)</li>
+    </ul>
+    <p>Der Entwickler nutzt diese E-Mails nur, um dir zu antworten und Fehler zu beheben, und löscht sie, wenn sie dafür nicht mehr gebraucht werden. Das Postfach des Entwicklers wird bei Google (Gmail) geführt.</p>
+  </div>
+
+  <hr class="divider">
+  <div class="section">
+    <div class="section-label">6 · Rechtsgrundlagen / Legal Basis</div>
+    <h2>Rechtsgrundlagen</h2>
+    <ul>
+      <li><b>Speichern auf deinem Gerät</b> (Abschnitt 3): § 25 Abs. 2 Nr. 2 TDDDG – unbedingt erforderlich, damit die App die von dir gewünschten Funktionen bereitstellen kann.</li>
+      <li><b>Standort und Abrufe beim Server des Entwicklers und bei den Diensten</b> (Abschnitte 2 und 4): Art. 6 Abs. 1 lit. b DSGVO – zur Bereitstellung der Funktionen, die du nutzt. Den Standortzugriff erlaubst du über die Android-Berechtigung und kannst ihn jederzeit entziehen.</li>
+      <li><b>IP-Adresse beim Abruf sowie Zählung und Fehlermeldungen des Servers</b> (Abschnitt 4): Art. 6 Abs. 1 lit. f DSGVO – berechtigtes Interesse daran, dass Server und Dienste erreichbar sind, ausreichend Leistung haben und Störungen behoben werden können.</li>
+      <li><b>Feedback per E-Mail</b> (Abschnitt 5): Art. 6 Abs. 1 lit. b und f DSGVO – Beantwortung deiner Anfrage und Verbesserung der App.</li>
+    </ul>
+  </div>
+
+  <hr class="divider">
+  <div class="section">
+    <div class="section-label">7 · Speicherdauer / Retention</div>
+    <h2>Wie lange Daten gespeichert werden</h2>
+    <p>Daten auf deinem Gerät bleiben, bis du sie änderst, löschst oder die App deinstallierst; die Position wird laufend überschrieben, das Ablaufprotokoll behält nur die letzten 120 Ereignisse, die Zählung der Wartezeiten nur 30 Tage.</p>
+    <p>Der Server des Entwicklers speichert weder IP-Adressen noch Positionen, Routen oder Suchtexte; Zählung und Fehlermeldungen löscht er nach etwa 14 Tagen (siehe Abschnitt 4). E-Mails löscht der Entwickler, wenn deine Anfrage erledigt ist. Wie lange die anderen Anbieter Daten aufbewahren, regeln deren Datenschutzbestimmungen.</p>
+  </div>
+
+  <hr class="divider">
+  <div class="section">
+    <div class="section-label">8 · Deine Rechte / Your Rights</div>
+    <h2>Deine Rechte nach der DSGVO</h2>
+    <p>Du hast das Recht auf Auskunft (Art. 15), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch (Art. 21 DSGVO). Wende dich dafür an <a href="mailto:strommytech@gmail.com">strommytech@gmail.com</a>. Daten auf deinem Gerät kannst du jederzeit selbst löschen (Abschnitt 3). Für Daten bei den Drittanbietern wende dich bitte an diese.</p>
+    <p>Du hast außerdem das Recht, dich bei einer Datenschutz-Aufsichtsbehörde zu beschweren (Art. 77 DSGVO), etwa bei der Behörde deines Bundeslandes.</p>
+    <p>Eine automatisierte Entscheidungsfindung oder ein Profiling im Sinne von Art. 22 DSGVO findet nicht statt.</p>
+  </div>
+
+
+  <hr class="divider">
+  <div class="section">
+    <div class="section-label">9 · Datensicherheit / Security</div>
+    <h2>Datensicherheit</h2>
+    <p>Alle Verbindungen der App laufen verschlüsselt über HTTPS. Deine lokal gespeicherten Daten liegen im geschützten Speicherbereich der App, auf den andere Apps nicht zugreifen können. Auf dem Server des Entwicklers gibt es keine Nutzerkonten und keine gespeicherten Fahrten.</p>
+  </div>
+
+  <hr class="divider">
+  <div class="section">
+    <div class="section-label">10 · Diese Webseite / This Website</div>
+    <h2>Diese Webseite</h2>
+    <p>Diese Seite wird über GitHub Pages bereitgestellt, einen Dienst von GitHub, Inc. Beim Aufruf verarbeitet GitHub technisch bedingt deine IP-Adresse, unter anderem für die Auslieferung und die Sicherheit der Seite, auch in den USA (<a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub-Datenschutzerklärung</a>). Die Seite selbst setzt keine Cookies, nutzt kein Tracking und lädt keine Inhalte von anderen Servern.</p>
+  </div>
+
+
+  <hr class="divider">
+  <div class="section">
+    <div class="section-label">11 · Änderungen / Changes</div>
+    <h2>Änderungen dieser Erklärung</h2>
+    <p>Ändert sich die Datenverarbeitung der App, wird diese Erklärung angepasst. Das Datum der letzten Änderung steht oben.</p>
+  </div>
+
+
+  <hr class="divider">
+  <div class="section">
+    <div class="section-label">12 · Kontakt / Contact</div>
+    <h2>Kontakt</h2>
+    <div class="contact-box">
+      <strong>Strommy-Tech</strong><br>
+      <span style="font-size:13px;color:var(--text-muted)">Inhaber: Simon Stromberg</span><br>
+      Rosenweg 9, 77963 Schwanau, Deutschland<br>
+      <a href="mailto:strommytech@gmail.com">strommytech@gmail.com</a><br>
+      <span style="font-size:13px;color:var(--text-muted)">WhereToCharge · de.strommytech.wheretocharge</span>
+    </div>
+  </div>
+
+
+</div>
+
+<div class="footer">
+  WhereToCharge · © 2026 Strommy-Tech · <a href="mailto:strommytech@gmail.com">strommytech@gmail.com</a>
+</div>
+
+</body>
+</html>
