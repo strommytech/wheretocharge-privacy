@@ -170,8 +170,8 @@
 <div class="container">
 
   <div class="intro">
-    <p>WhereToCharge zeigt dir, ob sich der Umweg zu einer Ladestation lohnt. Die App hat keine Nutzerkonten, keine Werbung, kein Tracking und keine Analyse-Werkzeuge. Ladestationen, Routen und die Ortssuche in Deutschland liefert ein eigener Server des Entwicklers in Deutschland. Er verarbeitet deine Anfragen nur, um sie zu beantworten. Gezählt wird nur, wie viele Anfragen er bekommt, ohne IP-Adresse, Route oder Suchtext. Weitere Daten gehen nur an die unten genannten Dienste, und nur, wenn eine Funktion sie braucht.</p>
-    <p>WhereToCharge shows you whether the detour to a charging station pays off. The app has no user accounts, no ads, no tracking and no analytics. Charging stations, routes and the place search in Germany come from the developer's own server in Germany. It processes your requests only to answer them. It only counts how many requests it receives, without IP address, route or search text. Other data is sent only to the services listed below, and only when a feature needs it.</p>
+    <p>WhereToCharge zeigt dir, ob sich der Umweg zu einer Ladestation lohnt. Die App hat keine Nutzerkonten, keine Werbung, kein Tracking und keine Analyse-Werkzeuge. Ladestationen, Routen und die Ortssuche in Deutschland liefert ein eigener Server des Entwicklers in Deutschland. Er verarbeitet deine Anfragen nur, um sie zu beantworten. Gezählt wird nur, wie viele Anfragen er bekommt und aus welchem und für welches Land, ohne IP-Adresse, Route oder Suchtext zu speichern. Weitere Daten gehen nur an die unten genannten Dienste, und nur, wenn eine Funktion sie braucht.</p>
+    <p>WhereToCharge shows you whether the detour to a charging station pays off. The app has no user accounts, no ads, no tracking and no analytics. Charging stations, routes and the place search in Germany come from the developer's own server in Germany. It processes your requests only to answer them. It only counts how many requests it receives and from and for which country, without storing IP address, route or search text. Other data is sent only to the services listed below, and only when a feature needs it.</p>
   </div>
 
   <hr class="divider">
@@ -240,7 +240,7 @@
         <div class="service-desc"><b>Übermittelt:</b> Koordinaten von Start, Ziel und Ladestationen; der Text, den du in der Ortssuche tippst oder in Android Auto eingibst bzw. sprichst; die Koordinaten eines Punkts, den du auf der Karte lange drückst; deine auf etwa 1 km gerundete Position, um das Land zu bestimmen (erneut nach einem Neustart der App oder wenn du dich über 50 km entfernt hast) · <b>Zweck:</b> Route, Umweg zu jeder Ladestation, Orte und Adressen finden. Der Server nutzt dafür die freie Software OSRM und Photon mit Kartendaten von OpenStreetMap.</div>
       </li>
     </ul>
-    <p><b>Was der Server speichert:</b> Deine IP-Adresse, Positionen, Routen und Suchtexte verarbeitet er nur, um die Anfrage zu beantworten; er schreibt sie in kein Protokoll. Um die Auslastung einzuschätzen, zählt er die Anfragen. Dazu hält er je Anfrage nur fest: Zeitpunkt, Name der App, Art der Anfrage (zum Beispiel „Route“ oder „Ortssuche“), Dauer, Datenmenge und ob sie geklappt hat. Bei einer Störung kommt eine technische Fehlermeldung ohne diese persönlichen Angaben dazu. Rückschlüsse auf dich oder dein Gerät sind damit nicht vorgesehen und für den Entwickler nicht möglich. Zählung und Fehlermeldungen werden nach etwa 14 Tagen gelöscht.</p>
+    <p><b>Was der Server speichert:</b> Deine IP-Adresse, Positionen, Routen und Suchtexte verarbeitet er, um die Anfrage zu beantworten und das Land zu bestimmen; er schreibt sie in kein Protokoll. Um die Auslastung einzuschätzen und den Server rechtzeitig auszubauen, zählt er die Anfragen. Dazu hält er je Anfrage nur fest: Zeitpunkt, Name der App, Art der Anfrage (zum Beispiel „Route“ oder „Ortssuche“), Dauer, Datenmenge, ob sie geklappt hat sowie das Land, aus dem und für das gefragt wird. Das Land bestimmt der Server selbst aus der IP-Adresse und den Koordinaten; beides verwirft er danach. Bei einer Störung kommt eine technische Fehlermeldung ohne diese persönlichen Angaben dazu. Rückschlüsse auf dich oder dein Gerät sind damit nicht vorgesehen und für den Entwickler nicht möglich. Einzelne Einträge und Fehlermeldungen werden nach etwa 14 Tagen gelöscht, zusammengefasste Summen nach 13 Monaten.</p>
     <h3>Dienste anderer Anbieter</h3>
     <p>Diese Anbieter verarbeiten die Daten in eigener Verantwortung nach ihren Datenschutzbestimmungen.</p>
     <ul class="service-list">
@@ -307,7 +307,7 @@
     <div class="section-label">7 · Speicherdauer / Retention</div>
     <h2>Wie lange Daten gespeichert werden</h2>
     <p>Daten auf deinem Gerät bleiben, bis du sie änderst, löschst oder die App deinstallierst; die Position wird laufend überschrieben, das Ablaufprotokoll behält nur die letzten 120 Ereignisse, die Zählung der Wartezeiten nur 30 Tage.</p>
-    <p>Der Server des Entwicklers speichert weder IP-Adressen noch Positionen, Routen oder Suchtexte; Zählung und Fehlermeldungen löscht er nach etwa 14 Tagen (siehe Abschnitt 4). E-Mails löscht der Entwickler, wenn deine Anfrage erledigt ist. Wie lange die anderen Anbieter Daten aufbewahren, regeln deren Datenschutzbestimmungen.</p>
+    <p>Der Server des Entwicklers speichert weder IP-Adressen noch Positionen, Routen oder Suchtexte; einzelne Einträge der Zählung und Fehlermeldungen löscht er nach etwa 14 Tagen, zusammengefasste Summen nach 13 Monaten (siehe Abschnitt 4). E-Mails löscht der Entwickler, wenn deine Anfrage erledigt ist. Wie lange die anderen Anbieter Daten aufbewahren, regeln deren Datenschutzbestimmungen.</p>
   </div>
 
   <hr class="divider">
